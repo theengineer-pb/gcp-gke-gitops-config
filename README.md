@@ -1,4 +1,4 @@
-# test-k8s
+# gcp-gke-gitops-config
 
 # Kubernetes Manifests — DevSecOps Project
 
@@ -28,7 +28,7 @@ NGINX Ingress Controller
 ## Repository Structure
 
 ```
-test-k8s/
+gcp-gke-gitops-config/
     ├── helm/
     │     ├── Chart.yaml              → Helm chart metadata
     │     ├── values.yaml             → App configuration (auto-updated by Jenkins)
@@ -95,7 +95,7 @@ kubectl apply -f manifests/clusterissuer.yaml
 Application configured in ArgoCD with:
 
 ```
-Repository URL  : https://github.com/theengineer-pb/test-k8s
+Repository URL  : https://github.com/theengineer-pb/gcp-gke-gitops-config
 Branch          : main
 Path            : helm
 Sync Policy     : Automatic
