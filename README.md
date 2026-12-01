@@ -12,7 +12,7 @@ manifests for automated deployments to GKE via ArgoCD.
 ## How it Works
 
 ```
-Jenkins CI pipeline (in test-repo) completes build
+Jenkins CI pipeline (in gcp-gke-devsecops-pipeline) completes build
               ↓
 Automatically updates image tag in helm/values.yaml
               ↓
@@ -106,7 +106,7 @@ Values File     : values.yaml
 
 ## Prerequisites
 
-- GKE cluster running (provisioned via test-repo Terraform)
+- GKE cluster running (provisioned via gcp-gke-devsecops-pipeline Terraform)
 - ArgoCD installed on GKE cluster
 - cert-manager installed on GKE cluster
 - NGINX Ingress Controller installed on GKE cluster
@@ -126,4 +126,4 @@ Values File     : values.yaml
 ## Related Repository
 
 CI pipeline and infrastructure code:
-**[test-repo](https://github.com/theengineer-pb/test-repo)**
+**[test-repo](https://github.com/theengineer-pb/gcp-gke-devsecops-pipeline)**
