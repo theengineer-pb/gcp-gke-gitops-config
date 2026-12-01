@@ -126,4 +126,4 @@ Values File     : values.yaml
 ## Related Repository
 
 CI pipeline and infrastructure code:
-**[test-repo](https://github.com/theengineer-pb/gcp-gke-devsecops-pipeline)**
+**[gcp-gke-devsecops-pipeline](https://github.com/theengineer-pb/gcp-gke-devsecops-pipeline)**
